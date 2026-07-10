@@ -1,0 +1,11 @@
+/node_modules
+/.next
+/out
+/build
+.env*.local
+*.tsbuildinfo
+next-env.d.ts
+.DS_Store
+
+# Local Claude Code settings (machine-specific)
+.claude/settings.local.json

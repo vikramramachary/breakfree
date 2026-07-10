@@ -1,0 +1,63 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color-scheme: light;
+  }
+
+  body {
+    @apply bg-cream text-ink font-body antialiased;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    @apply font-heading;
+  }
+}
+
+@layer components {
+  /* Uppercase tracked meta / eyebrow label (13px). */
+  .eyebrow {
+    @apply text-[13px] font-semibold uppercase tracking-[0.18em];
+  }
+
+  /* Long-form article body styling for the blog detail page. */
+  .prose-breakfree {
+    @apply text-[17px] leading-[1.7] text-charcoal;
+  }
+  .prose-breakfree p {
+    @apply mb-6;
+  }
+  .prose-breakfree p.lead {
+    @apply text-[20px] leading-[1.6] font-medium text-ink;
+  }
+  .prose-breakfree h2 {
+    @apply font-heading text-[28px] font-bold text-ink mt-12 mb-4;
+  }
+  .prose-breakfree h3 {
+    @apply font-heading text-[20px] font-semibold text-ink mt-8 mb-3;
+  }
+  .prose-breakfree ul {
+    @apply mb-6 list-disc space-y-2 pl-6;
+  }
+  .prose-breakfree a {
+    @apply text-coral underline underline-offset-2 hover:text-coralDark;
+  }
+}
+
+/* Hide scrollbars on the horizontal scroll-snap rails while keeping scroll. */
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
